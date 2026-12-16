@@ -127,6 +127,25 @@
   #story .phone { margin-top: 36px; } #story .logo { width: 340px; } #story .content { padding-top: 60px; }
   #flyer .tab span b { color: var(--pine); }
   #flyer .body ul { columns: 1; }
+
+  /* ---------- White background theme (applies to every ad) ---------- */
+  .ad, #flyer, #flyer .top { background: #fff; color: var(--char); }
+  .bg, .drift { display: none; }
+  .tint { display: none; }
+  .logo { filter: none; mix-blend-mode: multiply; }
+  .kicker { color: var(--pine); }
+  .headline { color: var(--char); text-shadow: none; }
+  .headline .hl { color: #c9731f; }
+  .sub { color: #3d3c38; }
+  .chip { background: #f2f5f7; border-color: #c6d3db; color: var(--char); }
+  .chip svg { color: var(--pine); }
+  .phone { box-shadow: 0 10px 26px rgba(43,42,40,.18); }
+  #square .meta, #story .meta, #flyer .cta .meta { color: #5a5852; }
+  .flake { background: #a9c7d8; }
+  .truck { color: var(--char); }
+  #story .card-photo { box-shadow: 0 22px 44px rgba(0,0,0,.28); }
+  #flyer .top { border-bottom: 6px solid var(--amber); height: 420px; }
+  #flyer .body { padding-top: 30px; }
 </style>
 </head>
 <body>
@@ -175,7 +194,7 @@
   <div class="bg"></div><div class="tint"></div>
   <svg class="truck" viewBox="0 0 440 150"><use href="#truckico"/></svg>
   <div class="content">
-    <img class="logo" src="assets/logo-badge.png" alt="Avalanche Property Services logo">
+    <img class="logo" src="assets/logo-badge-white.png" alt="Avalanche Property Services logo">
     <div class="kicker">Junk Removal · Auburn, Maine</div>
     <h1 class="headline">Junk? <span class="hl">Gone.</span></h1>
     <p class="sub">You point. We load it, haul it, and clean up.</p>
@@ -195,7 +214,7 @@
   <div class="bg"></div><div class="tint"></div>
   <svg class="truck" viewBox="0 0 440 150"><use href="#truckico"/></svg>
   <div class="content">
-    <img class="logo" src="assets/logo-badge.png" alt="Avalanche Property Services logo">
+    <img class="logo" src="assets/logo-badge-white.png" alt="Avalanche Property Services logo">
     <div class="kicker">Junk removal · Auburn, ME</div>
     <h1 class="headline">We haul<br><span class="hl">it away.</span></h1>
     <p class="sub">Garage, basement, yard or attic — we do<br>the heavy lifting so you don't have to.</p>
@@ -218,7 +237,7 @@
     <div class="bg"></div><div class="tint"></div>
     <div class="drift"><svg><use href="#drift"/></svg></div>
     <div class="content">
-      <img class="logo" src="assets/logo-badge.png" alt="Avalanche Property Services logo">
+      <img class="logo" src="assets/logo-badge-white.png" alt="Avalanche Property Services logo">
       <div class="kicker">Junk Removal · Auburn, ME</div>
       <h1 class="headline">Junk? <span class="hl">Gone.</span></h1>
       <p class="sub">We load it, haul it away, and leave the space clean.</p>
