@@ -118,7 +118,7 @@
   #square .drift, #story .drift { display: none; }
   .truck { position: absolute; left: 50%; transform: translateX(-50%); color: var(--snow); opacity: .95; }
   #square .truck { width: 400px; bottom: 74px; }
-  #story .truck { width: 470px; bottom: 122px; }
+  #story .truck { width: 470px; bottom: 122px; transform: translateX(-62%); }
   #square .headline { font-size: 128px; white-space: nowrap; }
   #square .meta, #story .meta { color: #ffd9a0; }
   #square .content { padding-top: 36px; }  #square .logo { width: 250px; }
@@ -154,6 +154,13 @@
   .headline .hl { color: #4b7a2a; }
   .phone { color: #2b2a14; }
   .chip svg { color: #4b7a2a; }
+
+  /* ---------- Agency credit ---------- */
+  .credit { position: absolute; z-index: 5; font-family: "Montserrat"; font-weight: 600; color: #8a8984; letter-spacing: .02em; white-space: nowrap; }
+  .credit b { font-weight: 800; color: var(--pine); }
+  #square .credit { right: 26px; bottom: 80px; font-size: 15px; }
+  #story .credit { right: 24px; bottom: 124px; font-size: 16px; }
+  #flyer .credit { right: 22px; bottom: 158px; font-size: 10px; }
 </style>
 </head>
 <body>
@@ -214,6 +221,7 @@
     <div class="phone"><svg width="54" height="54"><use href="#tel"/></svg>207-713-1235</div>
     <div class="meta">Free estimates · Call or text today</div>
   </div>
+  <div class="credit">Ad design by <b>Next Gen Design Co.</b></div>
   <div class="band">Quality<b>·</b>Reliability<b>·</b>Punctuality</div>
 </section>
 
@@ -236,6 +244,7 @@
     <div class="phone"><svg width="70" height="70"><use href="#tel"/></svg>207-713-1235</div>
     <div class="meta">Free estimates · Owner-operated</div>
   </div>
+  <div class="credit">Ad design by <b>Next Gen Design Co.</b></div>
   <div class="band">Quality<b>·</b>Reliability<b>·</b>Punctuality</div>
 </section>
 
@@ -276,6 +285,7 @@
     <div class="meta">Facebook: Avalanche Property Services · Auburn, Maine</div>
   </div>
 
+  <div class="credit">Ad design by <b>Next Gen Design Co.</b></div>
   <div class="scissors">✂</div>
   <div class="tabs">
     <div class="tab"><span><b>JUNK REMOVAL</b>207-713-1235</span></div>
