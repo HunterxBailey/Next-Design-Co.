@@ -1,9 +1,10 @@
 // Renders the ads to PNG (and the flyer to PDF).
 // Usage: node render.js            -> snowblowing ads (ads.html)
 //        node render.js lights     -> Christmas light ads (lights.html)
+//        node render.js junk       -> junk removal ads (junk.html)
 const { chromium } = require('playwright');
 const path = require('path');
-const which = process.argv[2] === 'lights' ? ['lights.html', 'christmas-lights'] : ['ads.html', 'snowblowing'];
+const which = { lights: ['lights.html', 'christmas-lights'], junk: ['junk.html', 'junk-removal'] }[process.argv[2]] || ['ads.html', 'snowblowing'];
 (async () => {
   const browser = await chromium.launch();
   const url = 'file://' + path.join(__dirname, which[0]);
