@@ -78,5 +78,5 @@ form.addEventListener('submit', async (e) => {
   // No form service set up: open the visitor's email app with the request filled in.
   const body = `Name: ${name}\nEmail: ${email}\nBusiness: ${business}\nInterested in: ${needs}\n\n${message}`;
   window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Quote request from ${name}`)}&body=${encodeURIComponent(body)}`;
-  note.textContent = 'Opening your email app to send the request…';
+  note.textContent = `Opening your email app… If nothing opens, email us at ${CONTACT_EMAIL}.`;
 });
