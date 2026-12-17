@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hunterxbailey.github.io/Next-Design-Co./sitemap.xml

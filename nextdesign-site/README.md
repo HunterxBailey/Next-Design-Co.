@@ -21,7 +21,30 @@ python3 -m http.server 8000
 ```
 Then open http://localhost:8000
 
-## Hosting
+## Going live on GitHub Pages (free)
 
-Upload the whole `nextdesign-site` folder to any static host (Netlify, Vercel, GitHub Pages,
-Cloudflare Pages) and connect your domain.
+The workflow `.github/workflows/deploy-nextdesign-site.yml` publishes this folder automatically.
+
+1. On GitHub, open the repository → **Settings** → **Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Merge this work into `main`. The site publishes within a couple of minutes to
+   https://hunterxbailey.github.io/Next-Design-Co./
+   After that, every change to `nextdesign-site/` on `main` republishes it.
+
+## Getting found on Google
+
+1. Go to https://search.google.com/search-console and add the site's address as a property
+   (choose **URL prefix**). Verify it with the **HTML tag** option: paste the tag Google gives you
+   into `index.html` under the `<title>` line, publish, then click Verify.
+2. In Search Console, open **Sitemaps** and submit `sitemap.xml`.
+3. Use **URL inspection** on the homepage and click **Request indexing**.
+Google usually lists a new site within a few days to a few weeks.
+
+## Custom domain (recommended)
+
+A domain such as `nextdesignco.com` (about $10–15 a year) looks more professional and ranks better
+than a github.io address. After buying one:
+
+1. In **Settings → Pages → Custom domain**, enter the domain and follow GitHub's DNS instructions.
+2. Replace `https://hunterxbailey.github.io/Next-Design-Co./` with your domain in `index.html`,
+   `robots.txt` and `sitemap.xml`. In `404.html`, change `/Next-Design-Co./` to `/`.
