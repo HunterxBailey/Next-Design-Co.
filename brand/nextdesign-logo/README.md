@@ -9,6 +9,7 @@ sits one step ahead.
 | `logo-horizontal.svg` / `-dark.svg` | Main logo: website header, email signature, decks |
 | `logo-stacked.svg` / `-dark.svg` | Square spaces: social posts, merch, signage |
 | `icon.svg` / `icon-dark.svg` | Profile pictures, app icon, favicon |
+| `instagram-profile-dark.svg` / `-light.svg` | Instagram profile picture: square, symbol sized to fit the circle crop. PNGs at 1080 and 320 px in `png/` |
 | `mark.svg` | Symbol only, on a transparent background |
 | `png/` | High-res PNG exports of each file above |
 | `brand-sheet.html` | One-page brand overview (`brand-sheet-preview.png`) |

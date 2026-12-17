@@ -69,3 +69,11 @@ files={
 }
 for n,c in files.items(): open(os.path.join(OUT,n),"w").write(c)
 print("ok")
+
+# Instagram profile pictures: full square background, mark sized to sit inside the circular crop.
+def insta(ink,bg,uid,size=1080):
+    s=size*0.0057  # mark corners land at ~84% of the circle's radius
+    off=size/2-60*s
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {size} {size}" width="{size}" height="{size}"><rect width="{size}" height="{size}" fill="{bg}"/>{mark(ink,uid,off,off,s)}</svg>\n'
+open(os.path.join(OUT,"instagram-profile-dark.svg"),"w").write(insta(PAPER,INK,"h"))
+open(os.path.join(OUT,"instagram-profile-light.svg"),"w").write(insta(INK,PAPER,"i"))
