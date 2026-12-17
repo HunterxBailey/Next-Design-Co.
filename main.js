@@ -5,6 +5,18 @@
   // Year
   document.getElementById("year").textContent = new Date().getFullYear();
 
+  // Opening menu (data in menu-data.js)
+  const menu = window.VARRO_MENU;
+  const cols = document.getElementById("menu-cols");
+  if (menu && cols) {
+    const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    const sec = (x) => `<div class="menu-sec"><h3>${esc(x.title)}</h3>${x.items.map(([n, d, p]) =>
+      `<div class="menu-item"><div class="menu-line"><span class="n">${esc(n)}</span>${p ? `<span class="dots"></span><span class="p">$${p}</span>` : ""}</div><p>${esc(d)}</p></div>`).join("")}</div>`;
+    const S = menu.sections;
+    cols.innerHTML = `<div>${S.slice(0, 3).map(sec).join("")}</div><div>${S.slice(3).map(sec).join("")}</div>`;
+    document.getElementById("menu-note").textContent = `${menu.note} · ${menu.allergens}`;
+  }
+
   // Nav background on scroll
   const nav = document.getElementById("nav");
   const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 40);
