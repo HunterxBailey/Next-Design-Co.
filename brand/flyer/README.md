@@ -1,0 +1,9 @@
+# Real estate office flyer
+
+US Letter (8.5 × 11 in), with white margins so it prints on any office or home printer.
+
+- `flyer-real-estate.pdf`: print this one (Actual size / 100%, colour).
+- `flyer-real-estate.png`: for texting, email or social media.
+
+The contact lines are blank so you can write your details in. To print them instead, fill in
+`CONTACT` at the top of `generate-flyer.js` and run `node generate-flyer.js` (needs Playwright).
