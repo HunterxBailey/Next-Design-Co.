@@ -3,8 +3,9 @@
 // To fill in your contact details, edit CONTACT below and run it again.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const D=__dirname, FONTS=path.join(D,'../../nextdesign-site/assets/fonts/');
-const CONTACT={phone:'',email:'',instagram:'',website:''}; // empty = a blank line to write on
+const CONTACT={phone:'',email:'',instagram:'@nextdesigncompany',website:''}; // empty = a blank line to write on
 
+const QR=fs.readFileSync(path.join(D,'instagram-qr.svg'),'utf8'); // links to instagram.com/nextdesigncompany
 const f=n=>'data:font/woff2;base64,'+fs.readFileSync(FONTS+n).toString('base64');
 const INK='#0D0D12',PAPER='#F5F2EB',A1='#FF4D2E',A2='#FF2E7E';
 const mark=(ink,id,s)=>`<svg viewBox="0 0 120 120" width="${s}" height="${s}"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${A1}"/><stop offset="1" stop-color="${A2}"/></linearGradient></defs><rect x="8" y="8" width="24" height="104" fill="${ink}"/><path d="M60 8 A52 52 0 0 1 60 112 L60 88 A28 28 0 0 0 60 32 Z" fill="${ink}"/><path d="M8 8 H34 L74 112 H48 Z" fill="url(#${id})"/><rect x="94" y="8" width="18" height="18" fill="url(#${id})"/></svg>`;
@@ -72,10 +73,11 @@ h2{font-family:S;font-size:23px;letter-spacing:-.5px;line-height:1.05}
 .card h3{font-family:S;font-size:17px;letter-spacing:-.3px;line-height:1.1}.card p{font-size:12.5px;line-height:1.42;color:#4A4952;margin-top:5px}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:.16in;background:${PAPER};border-radius:.16in;padding:.18in .24in}
 .why b{display:block;font-family:S;font-size:15px;letter-spacing:-.2px}.why span{display:block;font-size:12px;line-height:1.4;color:#55545C;margin-top:4px}
-.contact{margin-top:auto;display:grid;grid-template-columns:2.6in 1fr;gap:.25in;align-items:center;border:2px solid ${INK};border-radius:.18in;padding:.2in .28in}
+.contact{margin-top:auto;display:grid;grid-template-columns:2.35in 1fr 1.12in;gap:.25in;align-items:center;border:2px solid ${INK};border-radius:.18in;padding:.2in .28in}
 .contact h2{font-size:28px}.contact p{font-size:13px;color:#4A4952;margin-top:8px;line-height:1.4}
 .cis{display:grid;gap:.13in}.ci{display:flex;align-items:flex-end;gap:10px;font-size:13.5px}
-.cl{font-weight:600;white-space:nowrap;width:1.05in}.cv{font-weight:600}.blank{flex:1;border-bottom:1.5px solid #9A98A2;height:18px}
+.cl{font-weight:600;white-space:nowrap;width:.95in}.cv{font-weight:600;flex:1;border-bottom:1.5px solid transparent;padding-bottom:1px}
+.qr{text-align:center}.qr svg{width:1.12in;height:1.12in;display:block}.qr span{display:block;font-size:10px;font-weight:600;margin-top:6px;letter-spacing:.02em}.blank{flex:1;border-bottom:1.5px solid #9A98A2;height:18px}
 .foot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#6A6873}
 .foot .dm{font-weight:600;color:${INK}}
 </style></head><body><div class="page">
@@ -99,8 +101,9 @@ h2{font-family:S;font-size:23px;letter-spacing:-.5px;line-height:1.05}
  <section class="contact">
   <div><h2>Get a <span class="g">free quote.</span></h2><p>Tell us about your business and we’ll put together a plan and a clear price. No pressure.</p></div>
   <div class="cis">${line('Call or text',CONTACT.phone)}${line('Email',CONTACT.email)}${line('Instagram',CONTACT.instagram)}${line('Website',CONTACT.website)}</div>
+  <div class="qr">${QR}<span>Scan for Instagram</span></div>
  </section>
- <div class="foot"><span>Websites · Listing ads · Social media · Branding</span><span class="dm">On Instagram? DM us “NEXT”</span></div>
+ <div class="foot"><span>Websites · Listing ads · Social media · Branding</span><span class="dm">Instagram: @nextdesigncompany · DM us “NEXT”</span></div>
 </div></body></html>`;
 
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:816,height:1056},deviceScaleFactor:2});

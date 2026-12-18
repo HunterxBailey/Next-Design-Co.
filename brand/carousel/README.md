@@ -12,7 +12,7 @@ Here are 5 reasons people leave, and the free fix for each one 👉
 
 🔖 Save this so you can check your own site later
 📤 Send it to a business owner who needs it
-➕ Follow @nextdesignco for more small-business tips   ← swap in your real handle
+➕ Follow @nextdesigncompany for more small-business tips
 
 Want us to fix it for you? DM "NEXT" for a free quote.
 
