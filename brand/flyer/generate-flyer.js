@@ -3,7 +3,7 @@
 // To fill in your contact details, edit CONTACT below and run it again.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const D=__dirname, FONTS=path.join(D,'../../nextdesign-site/assets/fonts/');
-const CONTACT={phone:'',email:'',instagram:'@nextdesigncompany'}; // empty = a blank line to write on
+const CONTACT={phone:'(207) 346-1691',email:'',instagram:'@nextdesigncompany'}; // empty = a blank line to write on
 
 const QR=fs.readFileSync(path.join(D,'instagram-qr.svg'),'utf8'); // links to instagram.com/nextdesigncompany
 const f=n=>'data:font/woff2;base64,'+fs.readFileSync(FONTS+n).toString('base64');
