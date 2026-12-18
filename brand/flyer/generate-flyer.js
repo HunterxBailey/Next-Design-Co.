@@ -3,7 +3,7 @@
 // To fill in your contact details, edit CONTACT below and run it again.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const D=__dirname, FONTS=path.join(D,'../../nextdesign-site/assets/fonts/');
-const CONTACT={phone:'',email:'',instagram:'@nextdesigncompany',website:''}; // empty = a blank line to write on
+const CONTACT={phone:'',email:'',instagram:'@nextdesigncompany'}; // empty = a blank line to write on
 
 const QR=fs.readFileSync(path.join(D,'instagram-qr.svg'),'utf8'); // links to instagram.com/nextdesigncompany
 const f=n=>'data:font/woff2;base64,'+fs.readFileSync(FONTS+n).toString('base64');
@@ -75,7 +75,7 @@ h2{font-family:S;font-size:23px;letter-spacing:-.5px;line-height:1.05}
 .why b{display:block;font-family:S;font-size:15px;letter-spacing:-.2px}.why span{display:block;font-size:12px;line-height:1.4;color:#55545C;margin-top:4px}
 .contact{margin-top:auto;display:grid;grid-template-columns:2.35in 1fr 1.12in;gap:.25in;align-items:center;border:2px solid ${INK};border-radius:.18in;padding:.2in .28in}
 .contact h2{font-size:28px}.contact p{font-size:13px;color:#4A4952;margin-top:8px;line-height:1.4}
-.cis{display:grid;gap:.13in}.ci{display:flex;align-items:flex-end;gap:10px;font-size:13.5px}
+.cis{display:grid;gap:.17in}.ci{display:flex;align-items:flex-end;gap:10px;font-size:13.5px}
 .cl{font-weight:600;white-space:nowrap;width:.95in}.cv{font-weight:600;flex:1;border-bottom:1.5px solid transparent;padding-bottom:1px}
 .qr{text-align:center}.qr svg{width:1.12in;height:1.12in;display:block}.qr span{display:block;font-size:10px;font-weight:600;margin-top:6px;letter-spacing:.02em}.blank{flex:1;border-bottom:1.5px solid #9A98A2;height:18px}
 .foot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#6A6873}
@@ -100,7 +100,7 @@ h2{font-family:S;font-size:23px;letter-spacing:-.5px;line-height:1.05}
  </div>
  <section class="contact">
   <div><h2>Get a <span class="g">free quote.</span></h2><p>Tell us about your business and we’ll put together a plan and a clear price. No pressure.</p></div>
-  <div class="cis">${line('Call or text',CONTACT.phone)}${line('Email',CONTACT.email)}${line('Instagram',CONTACT.instagram)}${line('Website',CONTACT.website)}</div>
+  <div class="cis">${line('Call or text',CONTACT.phone)}${line('Email',CONTACT.email)}${line('Instagram',CONTACT.instagram)}</div>
   <div class="qr">${QR}<span>Scan for Instagram</span></div>
  </section>
  <div class="foot"><span>Websites · Listing ads · Social media · Branding</span><span class="dm">Instagram: @nextdesigncompany · DM us “NEXT”</span></div>
